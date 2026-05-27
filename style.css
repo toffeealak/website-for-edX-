@@ -1,0 +1,143 @@
+body {
+    background-color: #fff5f7;
+    color: rgb(26, 5, 221);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+#contact {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#contact a {
+    color: rgb(26, 5, 221);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    font-size: 18px;
+}
+
+#contact a:hover {
+    color: rgba(77, 31, 243, 0.533);
+    text-decoration: underline;
+}
+
+#contact h1 {
+    color: #1e90ff;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin-bottom: 20px !important;
+    color: #1e90ff;
+    text-align: center;
+}
+
+p {
+    margin-top: 0px !important;
+    text-align: center;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+nav {
+    margin-top: 40px;
+    text-align: center;
+}
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #777;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: rgb(4, 4, 177);
+    font-weight: bold;
+}
+
+nav a.active {
+    color: #1e90ff;
+}
+
+p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+    text-align: center;
+}
+
+button, .btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover, .btn:hover {
+    background-color: #0c78e0;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(30, 144, 255, 0.3);
+}
+
+button:active, .btn:active {
+    transform: translateY(0px);
+}
+
+.profile-pic {
+    width: 200px;
+    height: auto;
+    border-radius: 80%;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    margin: 15px 0;
+    border: 4px solid #1e90ff;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.more-about {
+    margin-top: 20px;
+    padding: 10px;
+    border: 2px solid #1e90ff;
+    border-radius: 10px;
+    background: #f0f8ff;
+}
+
+.more-about summary {
+    cursor: pointer;
+    font-weight: bold;
+    color:#1e90ff;
+}
+
+.more-about p {
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+section {
+    width: 80%;
+    max-width: 800px;
+    padding: 20px;
+    border-top: 2px solid rgba(77, 184, 255, 0.3);
+    margin: 30px auto;
+}
