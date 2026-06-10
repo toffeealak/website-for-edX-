@@ -1,27 +1,46 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <link rel="stylesheet" href="style.css">
-        <title>My First Website</title>
-    </head>
-    <body>
-        
-    <h1>Hello World!</h1>
-    <img src="kay.jpg" alt="Kay" class="profile-pic">
-    <p>Encoded with Visual Studio Code</p>
-        
-    <button class="btn">Click me</button>
-    
-    <nav>
-        <a href="index.html" class="active">Home</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact information</a>
-    </nav>
-
-    <script>
-    document.querySelector('button').addEventListener('click', function() {
-        alert('Good job!');
-            });
-    </script>
-    </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Jimmy</title>
+  <link rel="stylesheet" href="jstyle.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+      color: white;
+    }
+    .profile-pic {
+      width: 200px;
+      height: 300px;
+      border-radius: 100%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      margin-top: 10px;
+      border: 5px solid #013e83;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .contact {
+      margin-top: 25px;
+      padding-top: 15px;
+      border-top: 2px solid #0077ff;
+      font-size: 16px;
+      color: #333;
+    }
+    .contact p {
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="jimmy.jpg" alt="I'm Jimmy!" class="profile-pic">
+    <h2>Jimmy Refugio</h2>
+    <p>I'm only digital, but I really care for you.</p>
+    <p>I want you to learn coding (frontend / backend) with me. Let's work on together!</p>
+    <p>📱 Contact Me: 0917-5555888</p>
+    <p>📧 Email: jimmy@email.com</p>
+  </div>
+</body>
 </html>
